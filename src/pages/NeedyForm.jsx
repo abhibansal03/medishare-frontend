@@ -106,7 +106,7 @@ function convertToISODate(dateStr) {
       };
       reader.readAsDataURL(file);
       
-      let url="http://localhost:2006/needy/picreader";
+      let url=ai_url+"/needy/picreader";
       
       let fd=new FormData();
       fd.append("adhaarpic",file);
@@ -145,7 +145,7 @@ function convertToISODate(dateStr) {
     }
 
     try {
-    let url = "http://localhost:2006/needy/fetchdetails";
+    let url = ai_url+"/needy/fetchdetails";
      
 let fd=new FormData();
   for(let prop in formData)
@@ -188,8 +188,8 @@ let fd=new FormData();
     e.preventDefault();
     setIsSubmitting(true);
 
-    let url = "http://localhost:2006/needy/details";
-     
+    let url = ai_url+"/needy/details";
+
 const fd = new FormData();
     fd.append('emailId', formData.emailId);
     if (formData.frontAdhar) fd.append('frontAdhar', formData.frontAdhar);
@@ -244,8 +244,8 @@ async function modifyForm () {
     // Focus on first input and add visual feedback
     document.getElementById('emailId')?.focus();
 
-    let url = "http://localhost:2006/needy/updatedetails";
-     
+    let url = ai_url+"/needy/updatedetails";
+
 let fd=new FormData();
   for(let prop in formData)
   {
