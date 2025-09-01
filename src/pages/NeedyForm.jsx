@@ -3,6 +3,7 @@ import axios from 'axios';
 import { useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { toast } from 'react-toastify';
+import { ai_url } from '../config/url';
 
 const NeedyProfileForm = () => {
   const navigate=useNavigate();
